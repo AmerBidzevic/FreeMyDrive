@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+*.tmp
+*.cache
+*.pdb
+TestResults/
+coverage/
+FreeMyDrive.Analyzer/bin/
+FreeMyDrive.Analyzer/obj/
+FreeMyDrive.Analyzer/bin/Release/verify-build/
+NuGet.Config
